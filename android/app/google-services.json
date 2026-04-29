@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "629598864834",
+    "firebase_url": "https://kick-match-default-rtdb.firebaseio.com",
+    "project_id": "kick-match",
+    "storage_bucket": "kick-match.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629598864834:android:629abe9cc4c90c6250425b",
+        "android_client_info": {
+          "package_name": "com.mycompany.kickmatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVnK3JHUOopDD-zZb5rXew3xDfIZ9xITE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
